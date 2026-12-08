@@ -129,7 +129,7 @@ export function CheckoutDialog({ open, onClose, basket, availability, totalKobo,
             <form onSubmit={submit} className="mt-6 space-y-4">
               <Field label="Full name" name="fullName" autoComplete="name" required minLength={2} maxLength={120} />
               <Field label="Email (your tickets are sent here)" name="email" type="email" autoComplete="email" required maxLength={200} />
-              <Field label="Phone (optional)" name="phone" type="tel" autoComplete="tel" maxLength={20} pattern="\+?[0-9 \(\)\-]{7,20}" />
+              <Field label="Phone number" name="phone" type="tel" autoComplete="tel" required maxLength={20} pattern="\+?[0-9 \(\)\-]{7,20}" />
 
               {TURNSTILE_SITE_KEY && (
                 <>

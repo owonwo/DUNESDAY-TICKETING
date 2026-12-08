@@ -22,12 +22,11 @@ const Body = z.object({
   fullName: z.string().trim().min(2, "Enter your full name").max(120),
   email: z.string().trim().email("Enter a valid email address").max(200),
   phone: z
-    .string()
+    .string({ error: "Enter your phone number" })
     .trim()
+    .min(1, "Enter your phone number")
     .max(20)
-    .regex(/^\+?[0-9 ()-]{7,20}$/, "Enter a valid phone number")
-    .optional()
-    .or(z.literal("")),
+    .regex(/^\+?[0-9 ()-]{7,20}$/, "Enter a valid phone number"),
   idempotencyKey: z.string().uuid(),
   turnstileToken: z.string().max(4096).optional(),
 });
@@ -62,7 +61,7 @@ export const POST = handler("checkout", async (req: Request) => {
       items: body.items as Record<string, number>,
       email: body.email,
       fullName: body.fullName,
-      phone: body.phone || null,
+      phone: body.phone,
       idempotencyKey: body.idempotencyKey,
       provider: provider.name,
     });
