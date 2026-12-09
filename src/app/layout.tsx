@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "DUNESDAY — Dune & Doom opening day · Genesis Deluxe Cinemas, Port Harcourt",
   description:
-    "Friday 18 December 2026. Dune & Doom double feature ₦30K, Dune ₦20K, Doom ₦1K — large popcorn & drink included, plus the after party. Genesis Deluxe Cinemas, Tombia Street, GRA, Port Harcourt.",
+    "Friday 18 December 2026. Dune & Doom double feature ₦30K, single film ₦20K — large popcorn & drink included, plus the after party. Genesis Deluxe Cinemas, Tombia Street, GRA, Port Harcourt.",
   openGraph: {
     title: "DUNESDAY · 12.18.26",
     description: "Dune & Doom on opening day at Genesis Deluxe Cinemas, Port Harcourt. Save ₦5K + after party.",

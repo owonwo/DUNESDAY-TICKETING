@@ -70,8 +70,7 @@ export function Hero() {
             className="space-y-3"
           >
             <PriceLine price="30K" label="Dune & Doom" />
-            <PriceLine price="20K" label="Dune" />
-            <PriceLine price="1K" label="Doom" />
+            <PriceLine price="20K" label="Dune / Doom" />
             <div className="flex items-center gap-3 pt-1 font-display text-sm font-medium leading-tight text-cream sm:text-base">
               <span className="text-3xl font-light" aria-hidden>+</span>
               <span>
